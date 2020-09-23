@@ -1,7 +1,10 @@
 # Java
+> Model
+
 Customer.java
 * 홈페이지 회원들의 정보(id, password, name, gender, email)를 멤버변수로 가지는 클래스 
 * getter,setter,생성자에 대한 코드를 lombok 라이브러리를 이용해 @getter,@setter,@AllArgsConstructor 로 씀
+> service
 
 CustomerService.java
 * 회원들의 홈페이지 이용을 도울 수 있는 로직들을 담음
@@ -9,6 +12,7 @@ CustomerService.java
 * _addCustomer(Customer customer)_로 HashMap에 회원의 <id,customer> 저장
 * _findCustomer(String id)_로 회원이 맞는지 아닌지 확인하고 회원을 찾음
 * _login(String id,String password)_로 Customer 객체를 하나 만들고 회원들중 loginform.jsp에서 입력한 id의 회원이 있는지, 있다면 입력한 id와 password가 일치하는지 확인하고 맞으면 customer 객체 리턴, 없거나 틀리면 null 리턴
+> controller
 
 DoLogin.java
 * /dologin page
@@ -33,6 +37,8 @@ Home.java
 ***
 
 # JSP
+> view
+
 error.jsp
 * This is an error page.라는 문구가 뜨는 에러페이지
 * try again을 누르면 index.jsp로 이동
@@ -55,3 +61,4 @@ registerform.jsp
 registerSuccess.jsp
 * 회원가입시 입력한 정보들과 함께 회원가입에 성공했다고 뜨는 페이지
 * go to home page를 누르면 index.jsp로 이동
+
